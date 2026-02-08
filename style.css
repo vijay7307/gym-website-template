@@ -30,29 +30,70 @@ body {
 
 /* HERO */
 .hero {
+  position: relative;
   height: 90vh;
-  background: url("https://images.unsplash.com/photo-1558611848-73f7eb4001a1") center/cover no-repeat;
+  background: url("https://images.unsplash.com/photo-1558611848-73f7eb4001a1")
+    center/cover no-repeat;
   display: flex;
   align-items: center;
   padding: 0 10%;
   color: #fff;
+  overflow: hidden;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to right,
+    rgba(0, 0, 0, 0.75),
+    rgba(0, 0, 0, 0.3)
+  );
+}
+
+.hero-content {
+  position: relative;
+  max-width: 600px;
+  z-index: 1;
+}
+
+.tagline {
+  letter-spacing: 3px;
+  font-size: 0.8rem;
+  color: #ff3c3c;
+  font-weight: 600;
 }
 
 .hero-content h2 {
-  font-size: 3rem;
-}
-
-.hero-content p {
+  font-size: 3.2rem;
+  line-height: 1.1;
   margin: 15px 0;
 }
 
-.btn {
-  display: inline-block;
-  padding: 12px 25px;
+.hero-content p {
+  color: #ddd;
+  margin-bottom: 25px;
+}
+
+/* HERO BUTTONS */
+.hero-actions {
+  display: flex;
+  gap: 15px;
+}
+
+.btn.primary {
+  text-decoration: none;
   background: #ff0000;
   color: #fff;
+  padding: 14px 30px;
+}
+
+.btn.secondary {
+  border: 2px solid #fff;
+  padding: 14px 30px;
+  color: #fff;
+  background: transparent;
   text-decoration: none;
-  font-weight: 600;
 }
 
 /* SECTIONS */
@@ -105,16 +146,24 @@ body {
   }
 
   .hero {
-    height: 70vh;
-    padding: 0 5%;
     text-align: center;
   }
 
+  .hero-content {
+    max-width: 100%;
+  }
+
+  .hero-actions {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
   .hero-content h2 {
-    font-size: 2rem;
+    font-size: 2.2rem;
   }
 
   .section {
     padding: 40px 5%;
   }
+
 }
