@@ -138,6 +138,46 @@ body {
   object-fit: cover;
 }
 
+/* REVIEWS */
+.reviews {
+  background: #f7f7f7;
+}
+
+.review-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.review-card {
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  text-align: left;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.review-text {
+  font-style: italic;
+  color: #444;
+  margin-bottom: 20px;
+}
+
+.review-author {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.9rem;
+}
+
+.footer{
+  display: flex;
+  background-color: #444;
+  color: white;
+  justify-content: center;
+}
+
 @media (max-width: 768px) {
   .navbar {
     flex-direction: column;
